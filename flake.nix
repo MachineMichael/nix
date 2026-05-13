@@ -9,10 +9,10 @@ inputs = {
 		inputs.nixpkgs.follows = "nixpkgs";
 	};
 
-	oxwm = {
-		url = "github:tonybanters/oxwm";
-		inputs.nixpkgs.follows = "nixpkgs";
-	};
+	# oxwm = {
+	# 	url = "github:tonybanters/oxwm";
+	# 	inputs.nixpkgs.follows = "nixpkgs";
+	# };
 
 	helium = {
 		url = "github:schembriaiden/helium-browser-nix-flake";
@@ -25,7 +25,7 @@ inputs = {
 	};
 };
 
-outputs = inputs @ { self, nixpkgs, home-manager, oxwm, helium, ...}: 
+outputs = inputs @ { self, nixpkgs, home-manager, helium, ...}: 
 	let
 		system = "x86_64-linux";
 	in {
