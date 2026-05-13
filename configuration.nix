@@ -111,6 +111,7 @@
    vlc
    xwallpaper
    amnezia-vpn
+   git
  ];
 
   fonts.packages = with pkgs; [
