@@ -36,6 +36,7 @@
 	programs.alacritty = {
 		enable = true;
 	};
+	programs.xwallpaper.enable = true;
 	# inputs.oxwm = {
 	# 	enable =true;
 	# };
